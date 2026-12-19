@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+discharge_care.db
+qr_*.png
+Care_Guide_*.pdf

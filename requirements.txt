@@ -1,0 +1,8 @@
+gradio
+google-genai
+pymupdf
+python-docx
+fpdf2
+qrcode
+pillow
+numpy
